@@ -2,7 +2,7 @@
 
 ### Computer Science Student | Python Developer
 
-First-year BSc Computer Science at HiLCoE, Addis Ababa. Aiming to become an AI engineer — building with Python and Django, and learning PyTorch, RAG, and audio processing as I go.
+BSc Computer Science at HiLCoE, Addis Ababa. Aiming to become an AI engineer — building with Python and Django, and learning PyTorch, RAG, and audio processing as I go.
 
 **Open to:** an AI engineering internship or beginner Python / Django work, from January 2027.
 
