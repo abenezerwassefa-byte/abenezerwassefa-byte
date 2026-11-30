@@ -39,6 +39,13 @@ PyTorch · RAG basics · Whisper / audio processing
 
 ---
 
+## GitHub stats
+
+![Abenezer's GitHub stats](https://github-readme-stats.vercel.app/api?username=abenezerwassefa-byte&show_icons=true&theme=dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abenezerwassefa-byte&layout=compact&theme=dark&hide_border=true)
+
+---
+
 ### Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abenezer-w-assefa)
