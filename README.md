@@ -11,20 +11,15 @@ BSc Computer Science at HiLCoE, Addis Ababa. Aiming to become an AI engineer —
 ## What I'm building
 
 ### [Selah](https://github.com/abenezerwassefa-byte/Selah) — Django worship presentation app
-Lyrics into presentation-ready slides, with accounts and saved presentations. v1 is finished.
-No AI model connected yet, and no real-time audio following yet.
+I built Selah with Django and PostgreSQL that turns song lyrics into presentation-ready slides, so a worship team doesn't have to build slides by hand every Sunday.
 *Python · Django · PostgreSQL*
 
 ### [LYRA](https://github.com/abenezerwassefa-byte/LYRA) — monophonic piano transcription
-A prototype that detects pitch in piano audio and turns it into note data with timestamps. Librosa `pyin()`, A0–C8. Monophonic only — one note at a time.
+I built LYRA with Python and Librosa that turns piano audio into structured note data with timestamps, as a first step toward automated music transcription.
 *Python · Librosa · NumPy*
 
-### [ExamForge](https://github.com/abenezerwassefa-byte/ExamForge) — Django exam platform
-School-scoped permissions, 24-hour invite codes, student registration without a code.
-*Python · Django · PostgreSQL*
-
 ### [ClipForge](https://github.com/abenezerwassefa-byte/ClipForge) — automated video captions
-Whisper transcription + MoviePy / FFmpeg: voice, music, and video into a captioned MP4.
+I built ClipForge with Whisper, MoviePy, and FFmpeg that turns voice, music, and video into a captioned MP4 automatically, instead of editing captions by hand.
 *Python · Whisper · MoviePy · FFmpeg*
 
 ---
