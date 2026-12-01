@@ -1,5 +1,3 @@
-# Hi, I'm Abenezer Assefa
-
 <p align="center">
   <img src="assets/cyber-intro.gif" alt="Hi, I'm Abenezer — cyber-style green terminal banner" width="800">
 </p>
