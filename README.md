@@ -1,5 +1,9 @@
 # Hi, I'm Abenezer Assefa
 
+<p align="center">
+  <img src="assets/cyber-intro.gif" alt="Hi, I'm Abenezer — cyber-style green terminal banner" width="800">
+</p>
+
 ### Computer Science Student | Python Developer
 
 BSc Computer Science at HiLCoE, Addis Ababa. Aiming to become an AI engineer — building with Python and Django, and learning PyTorch, RAG, and audio processing as I go.
