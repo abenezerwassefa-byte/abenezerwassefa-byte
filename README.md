@@ -37,8 +37,6 @@ Computer Science student at HiLCoE, focused on AI engineering — Python, Django
   <sub>Python</sub>
 - `03` **[Selah](https://github.com/abenezerwassefa-byte/Selah)** — Django worship presentation app — lyrics into slides, with accounts and saved presentations. v1 finished.  
   <sub>HTML</sub>
-- `04` **[ExamForge](https://github.com/abenezerwassefa-byte/ExamForge)** — A web-based School Management System intended to be a centralized school administration, user management, course organization, student enrollment, and examination management system. Built with Django and PostgreSQL  
-  <sub>CSS</sub>
 
 <p align="center">
 <picture>
