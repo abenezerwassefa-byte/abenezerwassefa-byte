@@ -22,12 +22,10 @@ Computer Science student at HiLCoE, focused on AI engineering — Python, Django
 
 #### Selected work
 
-- `01` **[LYRA](https://github.com/abenezerwassefa-byte/LYRA)** — Monophonic piano transcription prototype — Librosa pitch detection to note data.  
+- `01` **[Animal Classifier](https://github.com/abenezerwassefa-byte/animal-classifier)** — CNN-based image classification project exploring deep learning to recognize 64 animal species.  
   <sub>Python</sub>
 - `02` **[ClipForge](https://github.com/abenezerwassefa-byte/ClipForge)** — A local Python-based media automation tool that combines voice recordings, background music, and video with AI-generated, timestamped captions to produce polished MP4 videos. Powered by OpenAI Whisper for local speech transcription.  
   <sub>Python</sub>
-- `03` **[Selah](https://github.com/abenezerwassefa-byte/Selah)** — Django worship presentation app — lyrics into slides, with accounts and saved presentations. v1 finished.  
-  <sub>HTML</sub>
 
 <p align="center">
 <picture>
